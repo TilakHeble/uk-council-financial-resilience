@@ -1,0 +1,5 @@
+cluster,archetype,councils,already_distressed,at_risk,new_distress,new_distress_rate,rate_elsewhere,odds_ratio,fisher_p
+0,Property investors,8,0,8,0,0.0,0.017543859649122806,0.0,1.0
+1,Indebted,51,0,51,3,0.058823529411764705,0.0,inf,0.022155928798877362
+2,"Thin reserves, little debt",72,2,70,0,0.0,0.027522935779816515,0.0,0.28158935408951097
+3,"Cash-rich, debt-free",50,0,50,0,0.0,0.023255813953488372,0.0,0.56081789156415

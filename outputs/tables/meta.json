@@ -1,0 +1,20 @@
+{
+  "reference_year": 2023,
+  "latest_year": 2026,
+  "k": 3,
+  "names": {
+    "0": "Running down reserves",
+    "1": "Big balance sheet",
+    "2": "Low-debt, tax-funded"
+  },
+  "n_reference": 150,
+  "n_prior": 11,
+  "n_new": 33,
+  "k_district": 4,
+  "names_district": {
+    "0": "Property investors",
+    "1": "Indebted",
+    "2": "Thin reserves, little debt",
+    "3": "Cash-rich, debt-free"
+  }
+}

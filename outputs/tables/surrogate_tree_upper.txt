@@ -1,0 +1,22 @@
+Depth-3 tree reproducing the k-means archetypes from raw ratios. Agreement with k-means: 88.0%
+Classes: 0 = Running down reserves, 1 = Big balance sheet, 2 = Low-debt, tax-funded
+
+|--- Reserves used this year / spend <= 0.08
+|   |--- Interest + debt repayment / spend <= 0.11
+|   |   |--- Net debt / spend <= 1.37
+|   |   |   |--- class: 2
+|   |   |--- Net debt / spend >  1.37
+|   |   |   |--- class: 0
+|   |--- Interest + debt repayment / spend >  0.11
+|   |   |--- Change in reserves ratio, 3 years <= 0.09
+|   |   |   |--- class: 0
+|   |   |--- Change in reserves ratio, 3 years >  0.09
+|   |   |   |--- class: 1
+|--- Reserves used this year / spend >  0.08
+|   |--- Usable reserves / net revenue spend <= 0.66
+|   |   |--- Social care spend growth, 3 years <= 0.20
+|   |   |   |--- class: 0
+|   |   |--- Social care spend growth, 3 years >  0.20
+|   |   |   |--- class: 0
+|   |--- Usable reserves / net revenue spend >  0.66
+|   |   |--- class: 1

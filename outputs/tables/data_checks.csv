@@ -1,0 +1,27 @@
+check,ours,published,pass,note
+RO 2022-23 Unitary Authority: RS_netrevexp_net_exp,12294097.0,12294078.0,True,class total row in the RO file
+RO 2022-23 Unitary Authority: RS_resoth_end_cy,4563781.0,4568224.0,True,class total row in the RO file
+RO 2022-23 Shire District: RS_netrevexp_net_exp,2752728.0,2752931.0,True,class total row in the RO file
+RO 2022-23 Shire District: RS_resoth_end_cy,3627420.0,3623615.0,True,class total row in the RO file
+RO 2022-23 Met District: RS_netrevexp_net_exp,10782289.0,10782478.0,True,class total row in the RO file
+RO 2022-23 Met District: RS_resoth_end_cy,4232653.0,4232653.0,True,class total row in the RO file
+RO 2022-23 London: RS_netrevexp_net_exp,7144537.0,7144526.0,True,class total row in the RO file
+RO 2022-23 London: RS_resoth_end_cy,4462616.0,4462616.0,True,class total row in the RO file
+RO 2022-23 Shire County: RS_netrevexp_net_exp,14389606.0,14389592.0,True,class total row in the RO file
+RO 2022-23 Shire County: RS_resoth_end_cy,5401012.0,5401012.0,True,class total row in the RO file
+RO 2024-25 Unitary Authority: RS_netrevexp_net_exp,15387502.0,15622817.0,True,class total row in the RO file; total includes MHCLG's estimate for E06000063 (not submitted)
+RO 2024-25 Unitary Authority: RS_resoth_end_cy,4588321.0,4659438.0,True,class total row in the RO file; total includes MHCLG's estimate for E06000063 (not submitted)
+RO 2024-25 Shire District: RS_netrevexp_net_exp,2788621.0,2788622.0,True,class total row in the RO file
+RO 2024-25 Shire District: RS_resoth_end_cy,3619549.0,3619550.0,True,class total row in the RO file
+RO 2024-25 Met District: RS_netrevexp_net_exp,12124114.0,12124114.0,True,class total row in the RO file
+RO 2024-25 Met District: RS_resoth_end_cy,3862546.0,3862546.0,True,class total row in the RO file
+RO 2024-25 London: RS_netrevexp_net_exp,8886483.0,8886484.0,True,class total row in the RO file
+RO 2024-25 London: RS_resoth_end_cy,3925775.0,3925775.0,True,class total row in the RO file
+RO 2024-25 Shire County: RS_netrevexp_net_exp,15083456.0,15083456.0,True,class total row in the RO file
+RO 2024-25 Shire County: RS_resoth_end_cy,4390614.0,4390614.0,True,class total row in the RO file
+"Upper-tier councils in 2022-23 (excl. City of London, Isles of Scilly)",150.0,150.0,True,
+Share of 2022-23 upper-tier councils with COR debt data,1.0,1.0,True,
+"EFS councils agreed, 2020-21 page",7.0,7.0,True,GOV.UK page text; 2025-26 total includes Lambeth's Housing Revenue Account support
+"EFS councils agreed, 2023-24 page",8.0,8.0,True,GOV.UK page text; 2025-26 total includes Lambeth's Housing Revenue Account support
+"EFS councils agreed, 2025-26 page",30.0,30.0,True,GOV.UK page text; 2025-26 total includes Lambeth's Housing Revenue Account support
+s114 councils matched to the panel,1.0,1.0,True,

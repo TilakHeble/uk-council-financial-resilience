@@ -1,0 +1,9 @@
+score,type,auc,ci_low,ci_high
+"Logistic regression trained on the outcome (5-fold CV, ceiling)",supervised,0.7198399085191539,0.6213465143407001,0.8094460987041632
+Low usable reserves alone (CIPFA headline),single ratio,0.7084048027444254,0.5945634722776226,0.8031108599200704
+Fragility index (position between Low-debt and Running-down centres),unsupervised,0.7069754145225843,0.593519882179676,0.8096282484548994
+First principal component (oriented to low reserves),unsupervised,0.6841052029731275,0.5719267564778401,0.7867567181246427
+High net debt alone,single ratio,0.6629502572898799,0.5575151455628153,0.7593823089994367
+"In the Fragile cluster (k-means, yes/no)",unsupervised,0.6106346483704974,0.5071372265122265,0.7051216643956167
+Isolation-forest anomaly score,unsupervised,0.5571755288736421,0.4375197155785391,0.6639079473985133
+GMM probability of the Fragile archetype,unsupervised,0.5343053173241853,0.4329218426501035,0.6401795177530473

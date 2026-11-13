@@ -1,0 +1,10 @@
+[project]
+name = "uk-council-financial-resilience"
+version = "1.0.0"
+description = "Clustering English councils into financial-resilience archetypes and testing them against later bailouts"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = ["ignore::RuntimeWarning", "ignore::UserWarning", "ignore::FutureWarning", "ignore::DeprecationWarning"]
