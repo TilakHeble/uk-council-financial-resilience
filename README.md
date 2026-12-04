@@ -63,7 +63,7 @@ and the [validation report](docs/validation_report.md).
   * GMM BIC;
   * Hennig bootstrap Jaccard stability.
 * **Tracking on a frozen scale.** Preprocessing and centroids are frozen at 2022-23, so movement between archetypes is real
-  change. Refitting each year would hide the sector-wide slide (shown in `learn/04`).
+  change. Refitting each year would hide the sector-wide slide.
 * **Explainable:** a depth-3 surrogate tree (88% fidelity) gives rules a finance officer can apply, and SHAP explains each
   council's assignment.
 * **Real public-sector data engineering:**
@@ -79,23 +79,12 @@ and the [validation report](docs/validation_report.md).
 src/council_resilience/  download (GOV.UK Content API), build (panel + distress), clustering, experiments
 scripts/                 figures, data checks, notebook builders
 notebooks/               01-05: data -> choosing k -> archetypes -> did they see it coming? -> movement, watchlist, districts
-learn/                   01-04: clustering from scratch to advanced practice
 app/                     Streamlit dashboard: archetype map, council explorer, watchlist, validation
 docs/                    executive summary, model development document, validation report
 outputs/                 tables, figures, saved models
 tests/                   unit tests
 ```
 
-## Learn: clustering from first principles
-
-[`learn/`](learn/README.md) teaches unsupervised learning on this data:
-* **k-means from scratch:** Lloyd's algorithm, k-means++, local minima, and why scaling decides the answer;
-* **choosing k:** silhouette and the gap statistic from scratch, bootstrap stability, external validation, and the trap of
-  choosing k by the outcome;
-* **beyond k-means:** linkage methods and the cophenetic correlation, EM for Gaussian mixtures from scratch, BIC, and
-  density clustering with the curse of dimensionality;
-* **seeing, explaining and tracking clusters:** PCA by SVD, t-SNE vs UMAP (good pictures, bad rulers), surrogate trees,
-  SHAP, and frozen vs refitted scales.
 
 ## Reproduce
 
@@ -105,7 +94,7 @@ PYTHONPATH=src python -m council_resilience.download      # ~30 MB from GOV.UK
 PYTHONPATH=src python -m council_resilience.build         # council-year panel and distress table
 PYTHONPATH=src python -m council_resilience.experiments   # all clustering experiments (~3 min)
 python scripts/validate.py && python scripts/make_figures.py
-python scripts/build_notebooks.py && python scripts/build_learn.py
+python scripts/build_notebooks.py
 pytest
 streamlit run app/streamlit_app.py
 ```

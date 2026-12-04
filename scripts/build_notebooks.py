@@ -154,7 +154,7 @@ sel[["k", "silhouette", "calinski_harabasz", "davies_bouldin", "gap", "gap_se", 
     md("""
 The criteria point the same way:
 * **gap statistic:** among k >= 2, Tibshirani's rule (smallest k whose gap is within one standard error of the next) picks
-  **k = 3**. With k = 1 included, the rule would choose a single cluster (learn/02 shows this);
+  **k = 3**. With k = 1 included, the rule would choose a single cluster;
 * **Gaussian-mixture BIC** (diagonal covariance) is lowest at k = 3;
 * **Davies-Bouldin** is lowest at k = 3;
 * **stability:** bootstrap ARI (0.62) and every cluster's Jaccard (>= 0.72) are highest at k = 3. Above k = 4, clusters

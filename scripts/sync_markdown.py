@@ -1,6 +1,6 @@
 """Copy markdown text from the notebook builders into already-executed notebooks (code and outputs untouched).
 
-    python scripts/sync_markdown.py learn 01 02     # or: notebooks 03
+    python scripts/sync_markdown.py notebooks 01 03
 """
 import importlib.util
 import sys
@@ -10,7 +10,7 @@ import nbformat
 
 ROOT = Path(__file__).resolve().parents[1]
 kind, keys = sys.argv[1], sys.argv[2:]
-spec = importlib.util.spec_from_file_location("b", ROOT / "scripts" / ("build_learn.py" if kind == "learn" else "build_notebooks.py"))
+spec = importlib.util.spec_from_file_location("b", ROOT / "scripts" / "build_notebooks.py")
 sys.path.insert(0, str(ROOT / "scripts"))
 b = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(b)
